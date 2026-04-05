@@ -9,8 +9,9 @@ export interface Employee {
 }
 
 export type EmployeeInput = Omit<Employee, "id">;
+ const NEXT_PUBLIC_API_URL="https://69cf5f6ba4647a9fc6754e56.mockapi.io/api/v1/employees";
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL as string;
+const BASE_URL =NEXT_PUBLIC_API_URL as string;
 const HEADERS = { "content-type": "application/json" };
 
 export async function getEmployees(): Promise<Employee[]> {
